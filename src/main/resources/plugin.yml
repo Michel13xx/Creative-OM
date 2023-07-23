@@ -1,0 +1,36 @@
+name: CreativeOM
+version: '${project.version}'
+main: gg.dsh.om.creativeom.CreativeOM
+api-version: 1.18
+authors: [ Michel13xx, Einfach_oscar ]
+website: om.dsh.gg
+depend: [ScoreboardPlus, PlaceholderAPI]
+
+commands:
+  gamemode:
+  gm:
+  Color:
+  setspawn:
+    description: Legen Sie den lokalen Spawnpunkt fest
+  spawn:
+    description: Tp Sie zum lokalen Spawnpunkt
+  weather:
+    description: Mach das Weather so wie du es willst
+  warp:
+    description: warp command
+    aliases: [ warps, delwarp, setwarp ]
+  day:
+    description:
+      Setzt die Zeit auf Tag
+    aliases: [ tag ]
+  Tag:
+    description:
+      Setzt die Zeit auf Tag
+  kopf:
+  tp:
+    description: Tp you to a player
+  Tphere:
+  commandspy:
+    aliases: [spy]
+  tpa:
+  tpaccept:
